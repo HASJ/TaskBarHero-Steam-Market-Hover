@@ -2,6 +2,8 @@
 
 A userscript that displays item descriptions, stats, rarity grades, slots, and buy/sell order book tables directly on hover in the Steam Community Market for the game **TBH: Task Bar Hero** (AppID: `3678970`).
 
+![Preview Screenshot](./preview.png)
+
 ## Features
 
 - **Item Descriptions & Stats:** Instantly view stats (Base Stats, Inherent Stats, Decoration Slots, etc.) on hover, without having to navigate to each item's detail page.
